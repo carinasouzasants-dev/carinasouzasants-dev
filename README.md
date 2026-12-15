@@ -14,7 +14,7 @@
 
 <br>
 
-## `$ whoami`
+## ✦ Sobre mim
 
 ```console
 carina@github:~$ whoami
@@ -29,7 +29,7 @@ Gosto de entender como as coisas funcionam antes de construir em cima delas. Nos
 
 <br>
 
-## `$ ls ./projetos`
+## 🗂️ Projetos
 
 <table>
 <tr>
@@ -94,7 +94,7 @@ Estudos, experimentos e projetos em andamento.
 
 <br>
 
-## `$ cat ./metodo.md`
+## 🧭 Como eu trabalho
 
 ```text
 experimentar ──► medir ──► construir ──► avaliar ──► aplicar
@@ -106,7 +106,7 @@ Uma ideia só vira parte do sistema depois que um teste mostra o que ela faz, in
 
 <br>
 
-## `$ stack --list`
+## 🛠️ Tecnologias
 
 <div align="center">
 
@@ -138,38 +138,21 @@ Uma ideia só vira parte do sistema depois que um teste mostra o que ela faz, in
 
 <br>
 
-## `$ cat ./pesquisa.md`
+## 🔬 Pesquisa
 
 <table>
 <tr>
-<td>📄</td>
 <td>
 
-**Modelagem matemática dinâmica da frequência cardíaca**<br>
-<sub>Pôster científico · IOCMA 2026</sub>
+### 📄 Mathematical Analysis of the Dynamic Modeling of Heart Rate
 
-</td>
-</tr>
-<tr>
-<td>🩸</td>
-<td>
+Artigo apresentado na **2nd International Online Conference on Mathematics and Applications** (IOCMA 2026, MDPI), sessão de Estatística e Pesquisa Operacional.
 
-**Gêmeo digital personalizado para diabetes tipo 1**<br>
-<sub>Em andamento · <a href="https://github.com/carinasouzasants-dev/insula">Insula</a></sub>
+<a href="https://sciforum.net/paper/31366"><img src="https://img.shields.io/badge/Ler%20o%20artigo%20%E2%86%92-6A2C67?style=for-the-badge&logo=readthedocs&logoColor=FFFFFF"/></a>
 
 </td>
 </tr>
 </table>
-
-<br>
-
-## `$ tail -f ./agora.log`
-
-```console
-[agora] construindo a calibração do gêmeo digital no Insula
-[agora] aprofundando em avaliação de LLMs, RAG e sistemas multiagentes
-[agora] melhorando meu inglês
-```
 
 <div align="center">
 
