@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D12,45:19121F,75:351A3B,100:6A2C67&height=240&section=header&text=Carina%20de%20Souza%20Santana&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=ARTIFICIAL%20INTELLIGENCE%20%C2%B7%20DATA%20%C2%B7%20SOFTWARE%20ENGINEERING&descAlignY=59&descSize=15&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D12,45:19121F,75:351A3B,100:6A2C67&height=240&section=header&text=Carina%20de%20Souza%20Santana&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=INTELIG%C3%8ANCIA%20ARTIFICIAL%20%C2%B7%20DADOS%20%C2%B7%20ENGENHARIA%20DE%20SOFTWARE&descAlignY=59&descSize=15&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=800&color=C88AE8&center=true&vCenter=true&width=820&lines=Software+Engineering+student+%C2%B7+AI+%26+Data;Building+AI+systems+I+can+test+and+explain;Generative+AI+%C2%B7+LLMs+%C2%B7+Agents+%C2%B7+Digital+twins;Experiment+%E2%86%92+Measure+%E2%86%92+Build+%E2%86%92+Apply" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=800&color=C88AE8&center=true&vCenter=true&width=820&lines=Estudante+de+Engenharia+de+Software;Sistemas+de+IA+que+d%C3%A1+para+testar+e+explicar;IA+generativa+%C2%B7+LLMs+%C2%B7+Agentes+%C2%B7+G%C3%AAmeos+digitais;Experimentar+%E2%86%92+Medir+%E2%86%92+Construir+%E2%86%92+Aplicar" alt="Apresentação" />
 
 <br>
 
@@ -11,40 +11,40 @@
 </a>
 &nbsp;
 <a href="mailto:carinasouzasants@gmail.com">
-<img src="https://img.shields.io/badge/Email-carinasouzasants%40gmail.com-351A3B?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/E--mail-carinasouzasants%40gmail.com-351A3B?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/>
 </a>
 
 </div>
 
 <br>
 
-## ✦ About me
+## ✦ Sobre mim
 
-I'm a Software Engineering student who likes to understand how things work before building on top of them.
+Sou estudante de Engenharia de Software e gosto de entender como as coisas funcionam antes de construir em cima delas.
 
-I build AI systems that can be **tested, measured and explained**: answers grounded in the source, numbers calculated in code, and limits written down instead of hidden.
+Construo sistemas de IA que dá para **testar, medir e explicar**: a resposta vem da fonte, o número é calculado no código e o limite fica escrito, não escondido.
 
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
 
-**🧠 Focus**
+**🧠 Foco**
 
-Generative AI · LLMs<br>AI Agents · RAG<br>Data Engineering
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**🔬 Research**
-
-Digital twins for health<br>Dynamic mathematical<br>modeling
+IA generativa · LLMs<br>Agentes · RAG<br>Engenharia de dados
 
 </td>
 <td width="33%" valign="top" align="center">
 
-**⚙️ How I work**
+**🔬 Pesquisa**
 
-Clean code · Tests<br>Evidence first<br>Honest limits
+Gêmeos digitais em saúde<br>Modelagem matemática<br>dinâmica
+
+</td>
+<td width="33%" valign="top" align="center">
+
+**⚙️ Como eu trabalho**
+
+Código limpo · Testes<br>Evidência primeiro<br>Limites às claras
 
 </td>
 </tr>
@@ -52,66 +52,61 @@ Clean code · Tests<br>Evidence first<br>Honest limits
 
 ---
 
-## 🚀 Featured project
+## 🗂️ Projetos
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
 ### 🩸 Insula
 
-**A digital twin for type 1 diabetes: test the insulin on the model before the person.**
+Gêmeo digital para diabetes tipo 1: **testar a insulina no modelo antes da pessoa**. Simula pacientes virtuais e mede com as métricas internacionais de Tempo no Alvo. Primeiro resultado: as crianças virtuais passaram **9,2%** do dia abaixo de 70 mg/dL, acima da meta de 4%.
 
-A wrong insulin dose can cause severe hypoglycemia. Insula simulates virtual patients, measures them with the international *Time in Range* metrics and is the base for calibrating a personalized twin from everyday data.
-
-**First result:** even with the patient's true parameters, standard therapy left virtual children **9.2%** of the day below 70 mg/dL, above the 4% safety target.
-
-`Python` `UVA/Padova simulator` `Simulation` `Pytest`
+`Python` `Simulador UVA/Padova` `Simulação` `20 testes`
 
 <a href="https://github.com/carinasouzasants-dev/insula">
-<img src="https://img.shields.io/badge/View%20project-0E9F8F?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Ver%20projeto-0E9F8F?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
 </td>
-<td width="45%" valign="top">
-
-<img src="https://raw.githubusercontent.com/carinasouzasants-dev/insula/main/results/01_baseline/child_004.png" width="100%" alt="Virtual patient child#004 in hypoglycemia"/>
-
-<sub>Virtual patient <code>child#004</code>: one day with standard therapy.</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-## 🗂️ Projects
-
-<table>
-<tr>
 <td width="50%" valign="top">
 
 ### ✦ LifeAdmin AI
 
-Assistant that answers questions about your documents and spreadsheets using **only what is in the files**. Totals are calculated in pandas, and a deadline only becomes a task after you confirm it.
+Assistente que responde perguntas sobre documentos e planilhas **usando só o que está nos arquivos**. Os totais são calculados em pandas, e um prazo só vira tarefa depois da confirmação.
 
-`Python` `Streamlit` `Gemini` `pandas` `32 tests`
+`Python` `Streamlit` `Gemini` `pandas` `32 testes`
 
 <a href="https://github.com/carinasouzasants-dev/lifeadmin-ai">
-<img src="https://img.shields.io/badge/View%20project-6A2C67?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Ver%20projeto-6A2C67?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 GenAI Research Lab
+
+Doze experimentos num problema agrícola para testar se a IA generativa **ajuda uma análise ou só escreve uma resposta bonita**: prompt, saída estruturada, RAG, embeddings, ferramentas e agentes.
+
+`Python` `Gemini` `RAG` `Embeddings` `12 experimentos`
+
+<a href="https://github.com/carinasouzasants-dev/genai-research-lab">
+<img src="https://img.shields.io/badge/Ver%20projeto-3A173D?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### 🧪 GenAI Research Lab
+### 🧭 Todos os repositórios
 
-Twelve experiments on one agricultural problem, testing whether Generative AI **helps an analysis or just writes a nice answer**: prompting, structured output, RAG, embeddings, tools and agents.
+Estudos, experimentos e projetos em andamento.
 
-`Python` `Gemini` `RAG` `Embeddings` `12 experiments`
+<br>
 
-<a href="https://github.com/carinasouzasants-dev/genai-research-lab">
-<img src="https://img.shields.io/badge/View%20project-3A173D?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+<a href="https://github.com/carinasouzasants-dev?tab=repositories">
+<img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rios-19121F?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
 </td>
@@ -120,11 +115,11 @@ Twelve experiments on one agricultural problem, testing whether Generative AI **
 
 ---
 
-## 🛠️ Tech stack
+## 🛠️ Tecnologias
 
 <div align="center">
 
-**AI & Data**
+**IA e dados**
 
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&theme=dark" />
 &nbsp;
@@ -132,11 +127,11 @@ Twelve experiments on one agricultural problem, testing whether Generative AI **
 <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
-**Databases**
+**Bancos de dados**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" />
 
-**Engineering & tools**
+**Engenharia e ferramentas**
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode&theme=dark" />
 &nbsp;
@@ -147,14 +142,14 @@ Twelve experiments on one agricultural problem, testing whether Generative AI **
 
 ---
 
-## 🔬 Research
+## 🔬 Pesquisa
 
 <table>
 <tr>
 <td>
 
-**Dynamic mathematical modeling of heart rate**<br>
-<sub>Scientific poster · IOCMA 2026</sub>
+**Modelagem matemática dinâmica da frequência cardíaca**<br>
+<sub>Pôster científico · IOCMA 2026</sub>
 
 </td>
 </tr>
@@ -162,17 +157,17 @@ Twelve experiments on one agricultural problem, testing whether Generative AI **
 
 ---
 
-## 🌱 Right now
+## 🌱 Agora
 
-- 🔬 Building the **personalized digital twin** in Insula
-- 🤖 Going deeper into **LLM evaluation, RAG and multi-agent systems**
-- 🗣️ Improving my **English**
+- 🔬 Construindo o **gêmeo digital personalizado** no Insula
+- 🤖 Aprofundando em **avaliação de LLMs, RAG e sistemas multiagentes**
+- 🗣️ Melhorando meu **inglês**
 
 <div align="center">
 
 <br>
 
-`Experiment` → `Measure` → `Build` → `Evaluate` → `Apply`
+`Experimentar` → `Medir` → `Construir` → `Avaliar` → `Aplicar`
 
 <br><br>
 
