@@ -16,17 +16,13 @@
 
 ## `$ whoami`
 
-```python
-class Carina:
-    nome       = "Carina de Souza Santana"
-    curso      = "Engenharia de Software"
-    foco       = ["IA generativa", "LLMs", "Agentes", "RAG", "Engenharia de dados"]
-    pesquisa   = ["Gêmeos digitais em saúde", "Modelagem matemática dinâmica"]
-    principios = ["testar", "medir", "explicar", "deixar o limite escrito"]
-    agora      = "Insula: gêmeo digital para diabetes tipo 1"
+```console
+carina@github:~$ whoami
+Carina de Souza Santana · Engenharia de Software
 
-    def construir(self, ideia):
-        return ideia.testar().medir().explicar()
+foco       IA generativa · LLMs · Agentes · RAG · Engenharia de dados
+pesquisa   Gêmeos digitais em saúde · Modelagem matemática dinâmica
+agora      Insula, gêmeo digital para diabetes tipo 1
 ```
 
 Gosto de entender como as coisas funcionam antes de construir em cima delas. Nos meus projetos, a resposta vem da fonte, o número é calculado no código e o limite fica escrito, não escondido.
@@ -45,7 +41,7 @@ Gosto de entender como as coisas funcionam antes de construir em cima delas. Nos
 
 Gêmeo digital para diabetes tipo 1: **testar a insulina no modelo antes da pessoa**. Simula pacientes virtuais e mede com as métricas internacionais de Tempo no Alvo.
 
-> **Primeiro resultado:** as crianças virtuais passaram **9,2%** do dia abaixo de 70 mg/dL. A meta de segurança é 4%.
+> **Primeiro resultado:** em média, as crianças virtuais passaram **9,2%** do dia abaixo de 70 mg/dL. A meta de segurança é 4%.
 
 <img src="https://skillicons.dev/icons?i=python&theme=dark" height="28"/> <img src="https://img.shields.io/badge/UVA%2FPadova-19121F?style=flat-square"/> <img src="https://img.shields.io/badge/20%20testes-19121F?style=flat-square&logo=pytest&logoColor=C88AE8"/>
 
@@ -86,8 +82,6 @@ Doze experimentos num problema agrícola para testar se a IA generativa **ajuda 
 </td>
 <td width="50%" valign="top">
 
-<img src="https://img.shields.io/badge/CONTINUA-19121F?style=flat-square"/>
-
 ### 🧭 Todos os repositórios
 
 Estudos, experimentos e projetos em andamento.
@@ -119,7 +113,7 @@ Uma ideia só vira parte do sistema depois que um teste mostra o que ela faz, in
 
 **IA e dados**
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow&theme=dark"/>
 <br>
 <img src="https://img.shields.io/badge/Gemini-19121F?style=for-the-badge&logo=googlegemini&logoColor=8E75FF"/>
 <img src="https://img.shields.io/badge/pandas-19121F?style=for-the-badge&logo=pandas&logoColor=C88AE8"/>
@@ -172,10 +166,10 @@ Uma ideia só vira parte do sistema depois que um teste mostra o que ela faz, in
 
 ## `$ tail -f ./agora.log`
 
-```diff
-+ construindo a calibração do gêmeo digital no Insula
-+ aprofundando em avaliação de LLMs, RAG e sistemas multiagentes
-+ melhorando meu inglês
+```console
+[agora] construindo a calibração do gêmeo digital no Insula
+[agora] aprofundando em avaliação de LLMs, RAG e sistemas multiagentes
+[agora] melhorando meu inglês
 ```
 
 <div align="center">
