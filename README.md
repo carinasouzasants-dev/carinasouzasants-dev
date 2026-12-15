@@ -96,11 +96,10 @@ Estudos, experimentos e projetos em andamento.
 
 ## `$ cat ./metodo.md`
 
-```mermaid
-%%{init: {'theme':'base', 'themeVariables': {'primaryColor':'#19121F','primaryTextColor':'#FFFFFF','primaryBorderColor':'#C88AE8','lineColor':'#C88AE8','fontFamily':'monospace'}}}%%
-flowchart LR
-    A["Experimentar"] --> B["Medir"] --> C["Construir"] --> D["Avaliar"] --> E["Aplicar"]
-    D -. "não fechou" .-> A
+```text
+experimentar ──► medir ──► construir ──► avaliar ──► aplicar
+     ▲                                      │
+     └────────────── não fechou ────────────┘
 ```
 
 Uma ideia só vira parte do sistema depois que um teste mostra o que ela faz, inclusive quando erra.
