@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D12,45:19121F,75:351A3B,100:6A2C67&height=260&section=header&text=Carina%20de%20Souza%20Santana&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=INTELIG%C3%8ANCIA%20ARTIFICIAL%20%C2%B7%20DADOS%20%C2%B7%20ENGENHARIA%20DE%20SOFTWARE&descAlignY=57&descSize=15&animation=fadeIn" width="100%"/>
+<img src="assets/banner.svg" width="100%" alt="Carina de Souza Santana · Engenharia de Software · FIAP · rumo a engenheira de IA"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=C88AE8&center=true&vCenter=true&multiline=false&width=860&height=45&lines=%3E+Estudante+de+Engenharia+de+Software;%3E+Sistemas+de+IA+que+d%C3%A1+para+testar+e+explicar;%3E+IA+generativa+%C2%B7+LLMs+%C2%B7+Agentes+%C2%B7+RAG;%3E+G%C3%AAmeos+digitais+para+a+sa%C3%BAde" alt="Apresentação" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=C88AE8&center=true&vCenter=true&multiline=false&width=860&height=45&lines=%3E+Rumo+a+engenheira+de+IA;%3E+IA+generativa+%C2%B7+LLMs+%C2%B7+Agentes+%C2%B7+RAG;%3E+Sistemas+de+IA+que+d%C3%A1+para+testar+e+explicar" alt="Apresentação" />
 
 <br>
 
@@ -16,16 +16,9 @@
 
 ## ✦ Sobre mim
 
-```console
-carina@github:~$ whoami
-Carina de Souza Santana · Engenharia de Software
+Sou estudante de **Engenharia de Software na FIAP** e estou construindo meu caminho para ser **engenheira de IA**.
 
-foco       IA generativa · LLMs · Agentes · RAG · Engenharia de dados
-pesquisa   Gêmeos digitais em saúde · Modelagem matemática dinâmica
-agora      Insula, gêmeo digital para diabetes tipo 1
-```
-
-Gosto de entender como as coisas funcionam antes de construir em cima delas. Nos meus projetos, a resposta vem da fonte, o número é calculado no código e o limite fica escrito, não escondido.
+Meu foco é IA generativa, LLMs, agentes e RAG aplicados a problemas reais. Quero sistemas que funcionem fora da demonstração: a resposta vem da fonte, o número é calculado no código, os testes mostram o comportamento e os limites ficam escritos, não escondidos. Cada projeto aqui é um passo nesse caminho.
 
 <br>
 
@@ -158,6 +151,6 @@ Artigo apresentado na **2nd International Online Conference on Mathematics and A
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A2C67,50:351A3B,100:0D0D12&height=120&section=footer&text=testar%20%C2%B7%20medir%20%C2%B7%20explicar&fontSize=18&fontColor=C88AE8&fontAlignY=72" width="100%"/>
+<img src="assets/footer.svg" width="100%" alt=""/>
 
 </div>

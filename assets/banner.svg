@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Carina de Souza Santana · Engenharia de Software · FIAP · rumo a engenheira de IA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E0B1C"/>
+      <stop offset="1" stop-color="#161130"/>
+    </linearGradient>
+    <radialGradient id="orbA"><stop offset="0" stop-color="#8B5CF6" stop-opacity=".55"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#EC9BC8" stop-opacity=".40"/><stop offset="1" stop-color="#EC9BC8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pulse"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/></radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#EDE4FF"/><stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" x2="1">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#F0ABFC"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="barclip"><rect x="470" y="222" width="260" height="10"/></clipPath>
+    <clipPath id="round"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .orb-a { animation: driftA 14s ease-in-out infinite alternate; }
+    .orb-b { animation: driftB 18s ease-in-out infinite alternate; }
+    @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(260px,40px); } }
+    @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(-280px,-30px); } }
+    .net line { stroke: #C4B5FD; stroke-opacity: .16; stroke-width: 1; }
+    .node { fill: #DDD0FF; animation: blink 4s ease-in-out infinite; }
+    .n1 { animation-delay: 1.3s; } .n2 { animation-delay: 2.6s; }
+    @keyframes blink { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+    .title { font: 700 54px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; letter-spacing: .5px; }
+    .sub { font: 500 20px 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; fill: #CBB8F5; letter-spacing: 1.2px; }
+    .shine { animation: sweep 4.5s ease-in-out infinite; }
+    @keyframes sweep { 0% { transform: translateX(-260px); } 100% { transform: translateX(260px); } }
+    .fade { animation: rise 1.2s ease-out both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <circle class="orb-a" cx="260" cy="90" r="260" fill="url(#orbA)"/>
+    <circle class="orb-b" cx="960" cy="240" r="240" fill="url(#orbB)"/>
+    <g class="net">
+      <line x1="137" y1="73" x2="235" y2="53"/><line x1="137" y1="73" x2="201" y2="126"/><line x1="137" y1="73" x2="61" y2="58"/><line x1="137" y1="73" x2="77" y2="91"/><line x1="235" y1="53" x2="201" y2="126"/><line x1="201" y1="126" x2="167" y2="242"/><line x1="201" y1="126" x2="228" y2="272"/><line x1="57" y1="162" x2="51" y2="143"/><line x1="57" y1="162" x2="77" y2="91"/><line x1="51" y1="143" x2="77" y2="91"/><line x1="61" y1="58" x2="77" y2="91"/><line x1="167" y1="242" x2="228" y2="272"/><line x1="1033" y1="134" x2="953" y2="239"/><line x1="1033" y1="134" x2="1052" y2="128"/><line x1="1033" y1="134" x2="1024" y2="51"/><line x1="1153" y1="47" x2="1118" y2="107"/><line x1="1153" y1="47" x2="1024" y2="51"/><line x1="1118" y1="107" x2="1052" y2="128"/><line x1="903" y1="64" x2="914" y2="180"/><line x1="903" y1="64" x2="878" y2="86"/><line x1="953" y1="239" x2="914" y2="180"/><line x1="914" y1="180" x2="878" y2="86"/><line x1="1052" y1="128" x2="1024" y2="51"/>
+      <circle r="2.6" fill="url(#pulse)"><animateMotion dur="3.0s" begin="0.00s" repeatCount="indefinite" path="M137,73 L235,53"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="4.4s" begin="0.74s" repeatCount="indefinite" path="M137,73 L61,58"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="5.8s" begin="1.48s" repeatCount="indefinite" path="M235,53 L201,126"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="3.7s" begin="2.22s" repeatCount="indefinite" path="M201,126 L228,272"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="5.1s" begin="2.96s" repeatCount="indefinite" path="M57,162 L77,91"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="3.0s" begin="0.70s" repeatCount="indefinite" path="M61,58 L77,91"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="4.4s" begin="1.44s" repeatCount="indefinite" path="M1033,134 L953,239"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="5.8s" begin="2.18s" repeatCount="indefinite" path="M1033,134 L1024,51"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="3.7s" begin="2.92s" repeatCount="indefinite" path="M1153,47 L1024,51"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="5.1s" begin="0.66s" repeatCount="indefinite" path="M903,64 L914,180"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="3.0s" begin="1.40s" repeatCount="indefinite" path="M953,239 L914,180"/></circle><circle r="2.6" fill="url(#pulse)"><animateMotion dur="4.4s" begin="2.14s" repeatCount="indefinite" path="M1052,128 L1024,51"/></circle>
+      <circle class="node n0" cx="137" cy="73" r="4.5"/><circle class="node n1" cx="235" cy="53" r="3"/><circle class="node n2" cx="201" cy="126" r="3"/><circle class="node n0" cx="57" cy="162" r="3"/><circle class="node n1" cx="51" cy="143" r="4.5"/><circle class="node n2" cx="61" cy="58" r="3"/><circle class="node n0" cx="167" cy="242" r="3"/><circle class="node n1" cx="77" cy="91" r="3"/><circle class="node n2" cx="228" cy="272" r="4.5"/><circle class="node n0" cx="1033" cy="134" r="3"/><circle class="node n1" cx="1153" cy="47" r="3"/><circle class="node n2" cx="1118" cy="107" r="3"/><circle class="node n0" cx="903" cy="64" r="4.5"/><circle class="node n1" cx="953" cy="239" r="3"/><circle class="node n2" cx="914" cy="180" r="3"/><circle class="node n0" cx="1052" cy="128" r="3"/><circle class="node n1" cx="1024" cy="51" r="4.5"/><circle class="node n2" cx="878" cy="86" r="3"/>
+    </g>
+    <g class="fade">
+      <text class="title" x="600" y="158" text-anchor="middle" fill="url(#name)">Carina de Souza Santana</text>
+      <text class="sub" x="600" y="204" text-anchor="middle">Engenharia de Software · FIAP · rumo a engenheira de IA</text>
+      <rect x="470" y="226" width="260" height="2" rx="1" fill="#FFFFFF" fill-opacity=".08"/>
+      <g clip-path="url(#barclip)"><g class="shine"><rect x="470" y="225" width="260" height="4" rx="2" fill="url(#bar)"/></g></g>
+    </g>
+  </g>
+</svg>
