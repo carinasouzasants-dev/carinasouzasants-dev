@@ -105,11 +105,8 @@ Estudos, experimentos e projetos em andamento.
 ```mermaid
 %%{init: {'theme':'base', 'themeVariables': {'primaryColor':'#19121F','primaryTextColor':'#FFFFFF','primaryBorderColor':'#C88AE8','lineColor':'#C88AE8','fontFamily':'monospace'}}}%%
 flowchart LR
-    A["🧪 Experimentar"] --> B["📏 Medir"]
-    B --> C["🛠️ Construir"]
-    C --> D["✅ Avaliar"]
-    D --> E["🚀 Aplicar"]
-    D -. "o resultado não fechou" .-> A
+    A["Experimentar"] --> B["Medir"] --> C["Construir"] --> D["Avaliar"] --> E["Aplicar"]
+    D -. "não fechou" .-> A
 ```
 
 Uma ideia só vira parte do sistema depois que um teste mostra o que ela faz, inclusive quando erra.
